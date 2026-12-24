@@ -10,15 +10,15 @@ Coding Agent and GitHub Issues.
 
 ## Solution Structure
 
-- TaskTracker.App: Console application and user interaction.
+- TaskTrackerByCopilot: Console application and user interaction.
 - TaskTracker.Core: Domain models and business logic.
 - TaskTracker.Tests: Unit tests using xUnit.
 
 ## Architecture Rules
 
 1. Keep all business logic inside TaskTracker.Core.
-2. Keep console input/output inside TaskTracker.App.
-3. TaskTracker.Core must not depend on TaskTracker.App.
+2. Keep console input/output inside TaskTrackerByCopilot.
+3. TaskTracker.Core must not depend on TaskTrackerByCopilot.
 4. TaskTracker.Tests should reference TaskTracker.Core.
 5. Avoid unnecessary abstractions and dependencies.
 6. Follow SOLID principles where appropriate.
