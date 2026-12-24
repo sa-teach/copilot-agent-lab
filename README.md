@@ -24,7 +24,7 @@ This repository is a practical lab for learning how AI agents interact with GitH
 ### Solution Structure (.NET 10)
 
 - `TaskTracker.Core` — domain models (`TaskItem`, `TaskSortField`) and `TaskService` for case-insensitive search, state filtering, and date sorting.
-- `TaskTrackerByCopilot` — console demonstration application.
+- `TaskTracker.App` — console demonstration application.
 - `TaskTracker.Tests` — xUnit unit tests.
 
 ### Build and Run
@@ -34,7 +34,7 @@ From the repository root:
 ```sh
 dotnet build
 dotnet test
-dotnet run --project TaskTrackerByCopilot
+dotnet run --project TaskTracker.App
 ```
 
 ## Русский
@@ -61,7 +61,7 @@ dotnet run --project TaskTrackerByCopilot
 ### Структура решения (.NET 10)
 
 - `TaskTracker.Core` — доменные модели (`TaskItem`, `TaskSortField`) и `TaskService` для поиска без учёта регистра, фильтрации по статусу и сортировки по датам.
-- `TaskTrackerByCopilot` — консольное демонстрационное приложение.
+- `TaskTracker.App` — консольное демонстрационное приложение.
 - `TaskTracker.Tests` — модульные тесты на xUnit.
 
 ### Сборка и запуск
@@ -71,5 +71,5 @@ dotnet run --project TaskTrackerByCopilot
 ```sh
 dotnet build
 dotnet test
-dotnet run --project TaskTrackerByCopilot
+dotnet run --project TaskTracker.App
 ```
