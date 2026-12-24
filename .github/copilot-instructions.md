@@ -14,6 +14,14 @@ Coding Agent and GitHub Issues.
 - TaskTracker.Core: Domain models and business logic.
 - TaskTracker.Tests: Unit tests using xUnit.
 
+## Git & Pull Request Workflow
+
+For every task, the agent must:
+
+1. Work on a separate branch created from `master`, using the appropriate prefix: `feat/*`, `fix/*`, `docs/*`, or `refactor/*`.
+2. Commit the changes and push the branch to `origin`.
+3. Automatically create a pull request targeting `master` through GitHub MCP, with `Closes #<issue_number>` in the description.
+
 ## Architecture Rules
 
 1. Keep all business logic inside TaskTracker.Core.
